@@ -2,7 +2,7 @@
   "license": {
     "status": "active",
     "expiration_date": "2026-01-01",
-    "cloud_backup": true,
+    "cloud_backup": false,
     "current_version": "Salsabil v2.4"
   },
   "developer_info": {
