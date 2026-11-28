@@ -1,7 +1,7 @@
 {
   "license": {
     "status": "active",
-    "expiration_date": "2027-01-01",
+    "expiration_date": "2026-01-01",
     "cloud_backup": true,
     "current_version": "Salsabil v2.4"
   },
@@ -54,14 +54,14 @@
     {
       "key": "SLSB-5D-9X2A-7K4P",
       "duration_days": 5,
-      "is_enabled": true,
+      "is_enabled": false,
       "is_used": false,
       "used_by_computer": ""
     },
     {
       "key": "SLSB-10D-3M8V-6R1W",
       "duration_days": 10,
-      "is_enabled": true,
+      "is_enabled": false,
       "is_used": false,
       "used_by_computer": ""
     },
